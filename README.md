@@ -38,7 +38,7 @@ Total: **29,605** lines of code across **198** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 15,627 · **Forks**: 485 · **Open issues**: 186 · **Contributors**: 40
+- **Stars**: 15,631 · **Forks**: 485 · **Open issues**: 186 · **Contributors**: 40
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **29,605** lines of code across **198** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 20 | 0 | 2 | 1 | 39 |
-| last60d | 2026-10-01 | 9 | 62 | 0 | 2 | 1 | 80 |
-| 90d | 2026-09-01 | 9 | 63 | 0 | 2 | 1 | 103 |
-| last180d | 2026-06-03 | 9 | 65 | 0 | 5 | 2 | 105 |
-| 360d | 2025-12-05 | 9 | 66 | 0 | 11 | 3 | 107 |
-| last720d | 2024-12-10 | 12 | 107 | 1 | 19 | 6 | 177 |
+| 30d | 2026-11-01 | 1 | 20 | 0 | 2 | 1 | 39 |
+| last60d | 2026-10-02 | 9 | 62 | 0 | 2 | 1 | 80 |
+| 90d | 2026-09-02 | 9 | 63 | 0 | 2 | 1 | 103 |
+| last180d | 2026-06-04 | 9 | 65 | 0 | 5 | 2 | 105 |
+| 360d | 2025-12-06 | 9 | 66 | 0 | 11 | 3 | 107 |
+| last720d | 2024-12-11 | 12 | 107 | 1 | 19 | 6 | 177 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for monolith lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:42:31Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:57:42Z._

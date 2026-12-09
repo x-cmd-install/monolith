@@ -48,12 +48,12 @@ Total: **30,403** lines of code across **199** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 17 | 0 | 3 | 1 | 14 |
-| last60d | 2026-10-09 | 6 | 44 | 0 | 3 | 2 | 69 |
-| 90d | 2026-09-09 | 9 | 65 | 0 | 3 | 2 | 109 |
-| last180d | 2026-06-11 | 9 | 67 | 0 | 6 | 3 | 111 |
-| 360d | 2025-12-13 | 9 | 68 | 0 | 12 | 4 | 113 |
-| last720d | 2024-12-18 | 12 | 109 | 1 | 20 | 7 | 183 |
+| 30d | 2026-11-09 | 0 | 17 | 0 | 3 | 1 | 14 |
+| last60d | 2026-10-10 | 6 | 41 | 0 | 3 | 2 | 69 |
+| 90d | 2026-09-10 | 9 | 65 | 0 | 3 | 2 | 109 |
+| last180d | 2026-06-12 | 9 | 67 | 0 | 6 | 3 | 111 |
+| 360d | 2025-12-14 | 9 | 68 | 0 | 12 | 4 | 113 |
+| last720d | 2024-12-19 | 12 | 109 | 1 | 20 | 7 | 183 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for monolith lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:55:48Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:25:39Z._

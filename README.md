@@ -14,11 +14,11 @@ x install monolith
 
 ## Code insight
 
-Total: **32,864** lines of code across **203** files in the top 5 languages.
+Total: **33,196** lines of code across **204** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 31,739 | 1,726 | 3,986 | 173 |
+| Rust | 32,071 | 1,738 | 4,022 | 174 |
 | JavaScript | 591 | 37 | 45 | 5 |
 | Html | 193 | 0 | 11 | 22 |
 | Toml | 119 | 1 | 10 | 1 |
@@ -33,27 +33,27 @@ Total: **32,864** lines of code across **203** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.12.0` (2026-11-02)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 15,659 · **Forks**: 488 · **Open issues**: 188 · **Contributors**: 42
+- **Stars**: 15,665 · **Forks**: 490 · **Open issues**: 188 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 354 · **Open PRs**: 2 · **Closed issues**: 140 · **Open issues**: 48 · **Commits**: 810
+- **Releases**: 35 · **Merged PRs**: 355 · **Open PRs**: 2 · **Closed issues**: 140 · **Open issues**: 48 · **Commits**: 812
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 10 | 1 | 1 | 1 | 28 |
-| last60d | 2026-10-14 | 3 | 43 | 1 | 3 | 2 | 80 |
-| 90d | 2026-09-14 | 9 | 72 | 1 | 3 | 2 | 130 |
-| last180d | 2026-06-16 | 9 | 74 | 1 | 6 | 3 | 132 |
-| 360d | 2025-12-18 | 9 | 75 | 1 | 11 | 4 | 134 |
-| last720d | 2024-12-23 | 12 | 116 | 2 | 20 | 7 | 204 |
+| 30d | 2026-11-14 | 0 | 11 | 1 | 1 | 1 | 30 |
+| last60d | 2026-10-15 | 3 | 44 | 1 | 3 | 2 | 82 |
+| 90d | 2026-09-15 | 9 | 73 | 1 | 3 | 2 | 132 |
+| last180d | 2026-06-17 | 9 | 75 | 1 | 6 | 3 | 134 |
+| 360d | 2025-12-19 | 9 | 76 | 1 | 11 | 4 | 136 |
+| last720d | 2024-12-24 | 12 | 117 | 2 | 20 | 7 | 206 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for monolith lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:58:22Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:58:09Z._

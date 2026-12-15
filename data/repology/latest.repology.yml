@@ -1,12 +1,26 @@
-- repo: parabola
-  subrepo: extra
+- repo: freebsd
+  srcname: www/monolith
+  binname: monolith
+  visiblename: www/monolith
+  version: 2.12.0
+  origversion: 2.12.0_1
+  status: newest
+  summary: CLI tool for saving complete web pages as a single HTML file
+  maintainers:
+    - tagattie@freebsd.org
+  categories:
+    - www
+- repo: alpine_3_18
+  subrepo: community
   srcname: monolith
   binname: monolith
   visiblename: monolith
-  version: 2.10.1
-  origversion: 2.10.1-1
+  version: 2.7.0
+  origversion: 2.7.0-r0
   status: outdated
-  summary: CLI to save web pages as single HTML files
+  summary: CLI tool for saving complete web pages as a single HTML file
+  maintainers:
+    - jakub@jirutka.cz
   licenses:
     - CC0-1.0
 - repo: alpine_3_19
@@ -16,43 +30,6 @@
   visiblename: monolith
   version: 2.7.0
   origversion: 2.7.0-r1
-  status: outdated
-  summary: CLI tool for saving complete web pages as a single HTML file
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: nix_unstable
-  srcname: monolith
-  visiblename: monolith
-  version: 2.12.0
-  origversion: null
-  status: newest
-  summary: Bundle any web page into a single HTML file
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: monolith
-  binname: monolith
-  visiblename: monolith
-  version: 2.7.0
-  origversion: 2.7.0-r0
-  status: outdated
-  summary: CLI tool for saving complete web pages as a single HTML file
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: monolith
-  binname: monolith
-  visiblename: monolith
-  version: 2.7.0
-  origversion: 2.7.0-r0
   status: outdated
   summary: CLI tool for saving complete web pages as a single HTML file
   maintainers:
@@ -72,13 +49,6 @@
     - jakub@jirutka.cz
   licenses:
     - CC0-1.0
-- repo: homebrew
-  srcname: monolith
-  visiblename: monolith
-  version: 2.12.0
-  origversion: null
-  status: newest
-  summary: CLI tool for saving complete web pages as a single HTML file
 - repo: alpine_3_21
   subrepo: community
   srcname: monolith
@@ -119,6 +89,19 @@
   licenses:
     - CC0-1.0
 - repo: alpine_3_24
+  subrepo: community
+  srcname: monolith
+  binname: monolith
+  visiblename: monolith
+  version: 2.10.1
+  origversion: 2.10.1-r0
+  status: outdated
+  summary: CLI tool for saving complete web pages as a single HTML file
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_25
   subrepo: community
   srcname: monolith
   binname: monolith
@@ -188,10 +171,21 @@
   srcname: monolith
   binname: monolith
   visiblename: monolith
-  version: 2.10.1
-  origversion: 2.10.1-r0
-  status: outdated
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: newest
   summary: CLI tool for saving complete web pages as a single HTML file
+  licenses:
+    - CC0-1.0
+- repo: chimera
+  subrepo: user
+  srcname: monolith
+  binname: monolith-doc
+  visiblename: monolith-doc
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: newest
+  summary: CLI tool for saving complete web pages as a single HTML file (documentation)
   licenses:
     - CC0-1.0
 - repo: chocolatey
@@ -201,16 +195,16 @@
   origversion: null
   status: outdated
   summary: ⬛️ CLI tool for saving complete web pages as a single HTML file
-- repo: freebsd
+- repo: pkgsrc_2026_2
   srcname: www/monolith
   binname: monolith
   visiblename: www/monolith
-  version: 2.12.0
+  version: 2.10.1
   origversion: null
-  status: newest
+  status: outdated
   summary: CLI tool for saving complete web pages as a single HTML file
   maintainers:
-    - tagattie@freebsd.org
+    - pkgsrc-users@netbsd.org
   categories:
     - www
 - repo: gnuguix
@@ -221,6 +215,13 @@
   origversion: null
   status: outdated
   summary: Command line tool for saving web pages as a single HTML file
+- repo: homebrew
+  srcname: monolith
+  visiblename: monolith
+  version: 2.12.0
+  origversion: null
+  status: newest
+  summary: CLI tool for saving complete web pages as a single HTML file
 - repo: homebrew
   srcname: monolith
   visiblename: monolith
@@ -330,18 +331,28 @@
     - fallback-mnt-nix@repology
   licenses:
     - CC0-1.0
-- repo: pkgsrc_2026_2
-  srcname: www/monolith
-  binname: monolith
-  visiblename: www/monolith
-  version: 2.10.1
+- repo: nix_stable_26_11
+  srcname: monolith
+  visiblename: monolith
+  version: 2.12.0
   origversion: null
-  status: outdated
-  summary: CLI tool for saving complete web pages as a single HTML file
+  status: newest
+  summary: Bundle any web page into a single HTML file
   maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
+    - fallback-mnt-nix@repology
+  licenses:
+    - CC0-1.0
+- repo: nix_unstable
+  srcname: monolith
+  visiblename: monolith
+  version: 2.12.0
+  origversion: null
+  status: newest
+  summary: Bundle any web page into a single HTML file
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - CC0-1.0
 - repo: pkgsrc_2026_3
   srcname: www/monolith
   binname: monolith
@@ -374,7 +385,7 @@
   origversion: null
   status: newest
   licenses:
-    - Unlicense
+    - 0BSD
 - repo: t2
   srcname: monolith
   visiblename: monolith

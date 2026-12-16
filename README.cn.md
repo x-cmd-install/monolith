@@ -38,7 +38,7 @@ x install monolith
 
 ## 流行度
 
-- **Star**: 15,669 · **Fork**: 490 · **开放 issue**: 188 · **贡献者**: 42
+- **Star**: 15,671 · **Fork**: 490 · **开放 issue**: 188 · **贡献者**: 42
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install monolith
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 11 | 1 | 1 | 1 | 30 |
-| last60d | 2026-10-16 | 3 | 35 | 1 | 3 | 2 | 82 |
-| 90d | 2026-09-16 | 9 | 73 | 1 | 3 | 2 | 132 |
-| last180d | 2026-06-18 | 9 | 75 | 1 | 6 | 3 | 134 |
-| 360d | 2025-12-20 | 9 | 76 | 1 | 11 | 4 | 136 |
-| last720d | 2024-12-25 | 12 | 117 | 2 | 20 | 7 | 206 |
+| 30d | 2026-11-16 | 0 | 11 | 1 | 1 | 1 | 30 |
+| last60d | 2026-10-17 | 2 | 35 | 1 | 3 | 2 | 82 |
+| 90d | 2026-09-17 | 9 | 73 | 1 | 3 | 2 | 132 |
+| last180d | 2026-06-19 | 9 | 75 | 1 | 6 | 2 | 134 |
+| 360d | 2025-12-21 | 9 | 76 | 1 | 11 | 4 | 136 |
+| last720d | 2024-12-26 | 12 | 117 | 2 | 20 | 7 | 206 |
 
 ## Release 资产
 
@@ -70,18 +70,6 @@ x install monolith
 | [Monolith-x86_64.AppImage](https://github.com/y2z/monolith/releases/download/v2.12.0/Monolith-x86_64.AppImage) | 34.1 MiB | `other` |
 | [Monolith.exe](https://github.com/y2z/monolith/releases/download/v2.12.0/Monolith.exe) | 10.4 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/monolith) 上共有 **37** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**24** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.10.1` | ⚠️ outdated |
-| Homebrew | `2.12.0` | ✅ latest |
-| Nix unstable | `2.12.0` | ✅ latest |
-| Void | `2.8.3` | ⚠️ outdated |
-| Alpine edge | `2.10.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 monolith 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `monolith` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +79,4 @@ monolith 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T20:58:02Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:40:23Z._

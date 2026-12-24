@@ -14,11 +14,11 @@ x install monolith
 
 ## Code insight
 
-Total: **37,775** lines of code across **209** files in the top 5 languages.
+Total: **37,967** lines of code across **209** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 36,506 | 1,823 | 4,344 | 179 |
+| Rust | 36,698 | 1,838 | 4,367 | 179 |
 | JavaScript | 591 | 37 | 45 | 5 |
 | Html | 202 | 0 | 11 | 23 |
 | Makefile | 145 | 11 | 43 | 1 |
@@ -33,27 +33,27 @@ Total: **37,775** lines of code across **209** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.12.0` (2026-11-02)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 15,689 · **Forks**: 491 · **Open issues**: 189 · **Contributors**: 43
+- **Stars**: 15,689 · **Forks**: 492 · **Open issues**: 189 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 365 · **Open PRs**: 3 · **Closed issues**: 142 · **Open issues**: 47 · **Commits**: 835
+- **Releases**: 35 · **Merged PRs**: 370 · **Open PRs**: 3 · **Closed issues**: 142 · **Open issues**: 47 · **Commits**: 841
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 20 | 2 | 1 | 2 | 52 |
-| last60d | 2026-10-24 | 2 | 44 | 2 | 3 | 3 | 103 |
-| 90d | 2026-09-24 | 9 | 83 | 2 | 3 | 3 | 155 |
-| last180d | 2026-06-26 | 9 | 85 | 2 | 6 | 3 | 157 |
-| 360d | 2025-12-28 | 9 | 86 | 2 | 11 | 5 | 159 |
-| last720d | 2025-01-02 | 12 | 127 | 3 | 20 | 8 | 229 |
+| 30d | 2026-11-24 | 0 | 25 | 2 | 1 | 2 | 58 |
+| last60d | 2026-10-25 | 2 | 49 | 2 | 3 | 3 | 109 |
+| 90d | 2026-09-25 | 9 | 88 | 2 | 3 | 3 | 161 |
+| last180d | 2026-06-27 | 9 | 90 | 2 | 6 | 3 | 163 |
+| 360d | 2025-12-29 | 9 | 91 | 2 | 11 | 5 | 165 |
+| last720d | 2025-01-03 | 12 | 132 | 3 | 20 | 8 | 235 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for monolith lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:12:53Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:53:31Z._

@@ -38,22 +38,22 @@ Total: **42,645** lines of code across **214** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 15,711 · **Forks**: 501 · **Open issues**: 189 · **Contributors**: 52
+- **Stars**: 15,719 · **Forks**: 502 · **Open issues**: 189 · **Contributors**: 52
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 388 · **Open PRs**: 1 · **Closed issues**: 148 · **Open issues**: 41 · **Commits**: 867
+- **Releases**: 35 · **Merged PRs**: 388 · **Open PRs**: 4 · **Closed issues**: 148 · **Open issues**: 41 · **Commits**: 867
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 43 | 1 | 1 | 2 | 79 |
-| last60d | 2026-10-31 | 1 | 63 | 1 | 3 | 3 | 127 |
-| 90d | 2026-10-01 | 9 | 105 | 1 | 3 | 3 | 178 |
-| last180d | 2026-07-03 | 9 | 108 | 1 | 6 | 3 | 189 |
-| 360d | 2026-01-04 | 9 | 109 | 1 | 11 | 5 | 191 |
-| last720d | 2025-01-09 | 12 | 150 | 1 | 20 | 8 | 261 |
+| 30d | 2026-12-01 | 0 | 43 | 4 | 0 | 2 | 79 |
+| last60d | 2026-11-01 | 1 | 63 | 4 | 3 | 3 | 127 |
+| 90d | 2026-10-02 | 9 | 105 | 4 | 3 | 3 | 178 |
+| last180d | 2026-07-04 | 9 | 108 | 4 | 6 | 3 | 189 |
+| 360d | 2026-01-05 | 9 | 109 | 4 | 11 | 5 | 191 |
+| last720d | 2025-01-10 | 12 | 150 | 4 | 19 | 8 | 261 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for monolith lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:11:56Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:18:27Z._

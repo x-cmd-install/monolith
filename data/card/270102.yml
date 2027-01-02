@@ -1,0 +1,160 @@
+about:
+  description: "⬛️ GUI/CLI tool and library for saving complete web pages as a single HTML file"
+  license: 0BSD
+  homepage: https://crates.io/crates/monolith
+  head: 249d211
+  archived: false
+  latestVersion: "v2.12.0"
+  latestRelease: "v2.12.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:05:37Z
+timeline:
+  created: 2017-02-20
+  lastCommit: 2027-01-02
+  lastVersion: 2026-11-02
+  lastRelease: 2026-11-02
+  lastPrerelease: 
+popularity:
+  star: 15729
+  watcher: 63
+  fork: 509
+  release: 35
+  contributor: 56
+  pullRequest: 443
+  issue: 193
+language:
+  Rust: 1917427
+  JavaScript: 29159
+  HTML: 6383
+  Makefile: 6170
+  Dockerfile: 1589
+  CSS: 292
+totalBytes: 1961020
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 61
+    openPR: 0
+    closedIssue: 5
+    openIssue: 0
+    commit: 101
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 81
+    openPR: 0
+    closedIssue: 9
+    openIssue: 1
+    commit: 149
+  last90d:
+    since: 2026-10-04
+    release: 9
+    mergedPR: 118
+    openPR: 0
+    closedIssue: 9
+    openIssue: 1
+    commit: 200
+  last180d:
+    since: 2026-07-06
+    release: 9
+    mergedPR: 127
+    openPR: 0
+    closedIssue: 12
+    openIssue: 1
+    commit: 211
+  last360d:
+    since: 2026-01-07
+    release: 9
+    mergedPR: 128
+    openPR: 0
+    closedIssue: 13
+    openIssue: 3
+    commit: 213
+  last720d:
+    since: 2025-01-12
+    release: 12
+    mergedPR: 169
+    openPR: 0
+    closedIssue: 25
+    openIssue: 6
+    commit: 283
+total:
+  release: 35
+  mergedPR: 407
+  openPR: 0
+  closedIssue: 154
+  openIssue: 39
+  commit: 889
+---
+path: /home/runner/.x-repo/github.com/y2z/monolith
+collectedAt: 2027-01-02T07:05:38Z
+loc:
+  Rust:
+    code: 43095
+    comments: 1877
+    blanks: 4819
+    files: 185
+  JavaScript:
+    code: 591
+    comments: 37
+    blanks: 45
+    files: 5
+  Sh:
+    code: 390
+    comments: 39
+    blanks: 32
+    files: 2
+  Html:
+    code: 202
+    comments: 0
+    blanks: 11
+    files: 23
+  Makefile:
+    code: 145
+    comments: 11
+    blanks: 43
+    files: 1
+  Toml:
+    code: 118
+    comments: 1
+    blanks: 9
+    files: 1
+  Yaml:
+    code: 97
+    comments: 1
+    blanks: 4
+    files: 2
+  Dockerfile:
+    code: 42
+    comments: 5
+    blanks: 15
+    files: 1
+  Svg:
+    code: 27
+    comments: 0
+    blanks: 0
+    files: 7
+  Css:
+    code: 19
+    comments: 1
+    blanks: 0
+    files: 9
+  Bitbake:
+    code: 0
+    comments: 92
+    blanks: 32
+    files: 1
+  Markdown:
+    code: 0
+    comments: 184
+    blanks: 98
+    files: 1
+total:
+  code: 44742
+  comments: 3335
+  blanks: 5135
+  files: 238
+---
+
+---
